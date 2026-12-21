@@ -1,3 +1,4 @@
 font-family = "FiraCode Nerd Font Mono"
 font-size = 12
 font-style = "Medium"
+command = shell:PATH="$PATH:/opt/homebrew/bin:/usr/local/bin:/home/linuxbrew/.linuxbrew/bin" exec env -u TMUX tmux new-session -A -s 0
